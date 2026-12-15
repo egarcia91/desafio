@@ -1,0 +1,25 @@
+**/bin/
+**/obj/
+**/logs/
+**/*.db
+**/*.db-*
+**/.vs/
+**/.vscode/
+**/*.user
+.git/
+.gitattributes
+.gitignore
+tests/
+postman/
+database/sqlserver/
+*.md
+*.slnx
+Dockerfile
+.dockerignore
+**/.env
+docker.env.example
+
+# La configuración de cada ambiente se inyecta por variables de entorno.
+**/appsettings.Development.json
+**/appsettings.Example.json
+**/launchSettings.json
