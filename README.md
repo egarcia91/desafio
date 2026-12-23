@@ -137,8 +137,31 @@ El health check informa el estado del circuito sin llamar al BCRA. Con el circui
 
 Se usó Claude Code (Anthropic) para generar el código, los scripts, los tests y este README a partir del enunciado.
 
-> TODO: completar con qué revisaste, qué cambiaste y qué decidiste vos.
+Mi parte:
+
+- Revisé y entendí el código generado. No le hice cambios.
+- Instalé Docker Engine en WSL, con asistencia de Claude Code, para probar la imagen.
+- Preparé la defensa técnica con preguntas asistidas por IA.
 
 ## Horas dedicadas
 
-> TODO: completar.
+Aproximadamente 12 horas.
+
+## Autoevaluación
+
+Notas de 0 a 4 según la grilla del enunciado. Los puntos se calculan como peso × nota ÷ 4.
+
+| Criterio | Peso | Auto | Puntos |
+|---|---|---|---|
+| Arquitectura en capas | 10 | 4 | 10 |
+| Base de datos | 10 | 2 | 5 |
+| Integración BCRA | 5 | 4 | 5 |
+| Cache y configuración | 5 | 4 | 5 |
+| Endpoints REST | 5 | 4 | 5 |
+| Logging y Correlation ID | 10 | 4 | 10 |
+| Resiliencia | 15 | 3 | 11,25 |
+| Testing | 15 | 4 | 15 |
+| Docker | 5 | 2 | 2,5 |
+| Entrega y README | 5 | 4 | 5 |
+| Defensa técnica | 15 | 3 | 11,25 |
+| **Total** | **100** | | **85** |
